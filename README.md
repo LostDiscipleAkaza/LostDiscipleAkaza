@@ -68,7 +68,7 @@
 
 ---
 
-## 🎴 Collector's Edition · Git Skin
+## 🎴 Collector's Edition
 
 <div align="center">
 
