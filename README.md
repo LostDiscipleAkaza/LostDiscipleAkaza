@@ -68,6 +68,43 @@
 
 ---
 
+## 🎴 Collector's Edition · Git Skin
+
+<div align="center">
+
+<img src="skins/holo-hero.svg" width="100%" alt="LostDiscipleAkaza Collector's Edition Holo Card" />
+
+<br/>
+
+<p align="center">
+  <a href="https://github.com/LostDiscipleAkaza/HawkEyes">
+    <img src="skins/card-01.svg" width="48.5%" alt="HawkEyes" />
+  </a>
+  <a href="https://github.com/LostDiscipleAkaza/Sentrix">
+    <img src="skins/card-02.svg" width="48.5%" alt="Sentrix" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/LostDiscipleAkaza/ASCII-Rendering-Engine">
+    <img src="skins/card-03.svg" width="48.5%" alt="ASCII-Rendering-Engine" />
+  </a>
+  <a href="https://github.com/LostDiscipleAkaza/chess-website">
+    <img src="skins/card-04.svg" width="48.5%" alt="chess-website" />
+  </a>
+</p>
+
+<img src="skins/powers.svg" width="100%" alt="Language Powers" />
+
+<br/>
+
+<img src="skins/season.svg" width="100%" alt="Season 26 Weeks &amp; Streaks" />
+
+<sub><i>Holo Card · Collector's Edition · Auto-synced daily via GitHub Actions</i></sub>
+
+</div>
+
+---
+
 ## 🚀 Featured Projects
 
 | Project | Description | Stack / Category |
