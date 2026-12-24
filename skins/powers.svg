@@ -24,35 +24,35 @@
     <rect x="0" y="-11" width="14" height="14" rx="3.5" fill="#3572A5" />
     <text x="24" y="0" fill="#e2e8f0" font-size="13.5" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">Python</text>
     <rect x="175" y="-10" width="540" height="12" rx="6" fill="#1a1e2e" />
-    <rect x="175" y="-10" width="443" height="12" rx="6" fill="#3572A5" />
-    <text x="798" y="0" fill="#94a3b8" font-size="12.5" font-weight="600" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">82%</text>
+    <rect x="175" y="-10" width="389" height="12" rx="6" fill="#3572A5" />
+    <text x="798" y="0" fill="#94a3b8" font-size="12.5" font-weight="600" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">72%</text>
   </g>
   <g transform="translate(28, 96)">
+    <rect x="0" y="-11" width="14" height="14" rx="3.5" fill="#f1e05a" />
+    <text x="24" y="0" fill="#e2e8f0" font-size="13.5" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">JavaScript</text>
+    <rect x="175" y="-10" width="540" height="12" rx="6" fill="#1a1e2e" />
+    <rect x="175" y="-10" width="81" height="12" rx="6" fill="#f1e05a" />
+    <text x="798" y="0" fill="#94a3b8" font-size="12.5" font-weight="600" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">15%</text>
+  </g>
+  <g transform="translate(28, 128)">
     <rect x="0" y="-11" width="14" height="14" rx="3.5" fill="#e34c26" />
     <text x="24" y="0" fill="#e2e8f0" font-size="13.5" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">HTML</text>
     <rect x="175" y="-10" width="540" height="12" rx="6" fill="#1a1e2e" />
-    <rect x="175" y="-10" width="65" height="12" rx="6" fill="#e34c26" />
-    <text x="798" y="0" fill="#94a3b8" font-size="12.5" font-weight="600" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">12%</text>
+    <rect x="175" y="-10" width="43" height="12" rx="6" fill="#e34c26" />
+    <text x="798" y="0" fill="#94a3b8" font-size="12.5" font-weight="600" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">8%</text>
   </g>
-  <g transform="translate(28, 128)">
+  <g transform="translate(28, 160)">
     <rect x="0" y="-11" width="14" height="14" rx="3.5" fill="#7c3aed" />
     <text x="24" y="0" fill="#e2e8f0" font-size="13.5" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">CSS</text>
     <rect x="175" y="-10" width="540" height="12" rx="6" fill="#1a1e2e" />
     <rect x="175" y="-10" width="27" height="12" rx="6" fill="#7c3aed" />
     <text x="798" y="0" fill="#94a3b8" font-size="12.5" font-weight="600" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">5%</text>
   </g>
-  <g transform="translate(28, 160)">
+  <g transform="translate(28, 192)">
     <rect x="0" y="-11" width="14" height="14" rx="3.5" fill="#555555" />
     <text x="24" y="0" fill="#e2e8f0" font-size="13.5" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">C</text>
     <rect x="175" y="-10" width="540" height="12" rx="6" fill="#1a1e2e" />
     <rect x="175" y="-10" width="18" height="12" rx="6" fill="#555555" />
-    <text x="798" y="0" fill="#94a3b8" font-size="12.5" font-weight="600" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1%</text>
-  </g>
-  <g transform="translate(28, 192)">
-    <rect x="0" y="-11" width="14" height="14" rx="3.5" fill="#f1e05a" />
-    <text x="24" y="0" fill="#e2e8f0" font-size="13.5" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">JavaScript</text>
-    <rect x="175" y="-10" width="540" height="12" rx="6" fill="#1a1e2e" />
-    <rect x="175" y="-10" width="18" height="12" rx="6" fill="#f1e05a" />
     <text x="798" y="0" fill="#94a3b8" font-size="12.5" font-weight="600" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1%</text>
   </g>
 </svg>
